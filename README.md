@@ -4,6 +4,8 @@ An interactive CLI for searching the most popular search engines, using `site` p
 
 _This project was created as a practice exercise for a lab in the "Seguridad informática" class._
 
+![showcase](./repo/demo.gif)
+
 ## Run the project
 
 ```sh
